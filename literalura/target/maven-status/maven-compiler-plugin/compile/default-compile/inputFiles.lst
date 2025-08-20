@@ -1,0 +1,12 @@
+/home/jguilherme936/NetBeansProjects/literalura/src/main/java/com/alura/literalura/LiteraluraApplication.java
+/home/jguilherme936/NetBeansProjects/literalura/src/main/java/com/alura/literalura/model/Autor.java
+/home/jguilherme936/NetBeansProjects/literalura/src/main/java/com/alura/literalura/model/DadosAutor.java
+/home/jguilherme936/NetBeansProjects/literalura/src/main/java/com/alura/literalura/model/DadosLivro.java
+/home/jguilherme936/NetBeansProjects/literalura/src/main/java/com/alura/literalura/model/DadosResultados.java
+/home/jguilherme936/NetBeansProjects/literalura/src/main/java/com/alura/literalura/model/Livro.java
+/home/jguilherme936/NetBeansProjects/literalura/src/main/java/com/alura/literalura/principal/Principal.java
+/home/jguilherme936/NetBeansProjects/literalura/src/main/java/com/alura/literalura/repository/AutorRepository.java
+/home/jguilherme936/NetBeansProjects/literalura/src/main/java/com/alura/literalura/repository/LivroRepository.java
+/home/jguilherme936/NetBeansProjects/literalura/src/main/java/com/alura/literalura/service/ConsumoApi.java
+/home/jguilherme936/NetBeansProjects/literalura/src/main/java/com/alura/literalura/service/ConverteDados.java
+/home/jguilherme936/NetBeansProjects/literalura/src/main/java/com/alura/literalura/service/IConverteDados.java

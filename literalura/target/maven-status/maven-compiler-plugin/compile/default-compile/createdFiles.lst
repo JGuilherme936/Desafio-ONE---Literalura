@@ -1,0 +1,12 @@
+com/alura/literalura/principal/Principal.class
+com/alura/literalura/LiteraluraApplication.class
+com/alura/literalura/repository/LivroRepository.class
+com/alura/literalura/model/DadosLivro.class
+com/alura/literalura/model/Autor.class
+com/alura/literalura/model/DadosResultados.class
+com/alura/literalura/model/DadosAutor.class
+com/alura/literalura/service/IConverteDados.class
+com/alura/literalura/model/Livro.class
+com/alura/literalura/service/ConverteDados.class
+com/alura/literalura/repository/AutorRepository.class
+com/alura/literalura/service/ConsumoApi.class
